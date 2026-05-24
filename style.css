@@ -1,0 +1,50 @@
+body{
+    background:#f2f2f2;
+    font-family:Arial;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    background:white;
+    padding:20px;
+    margin-top:30px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+.profile{
+    width:150px;
+    border-radius:50%;
+}
+
+h1{
+    color:blue;
+}
+
+h2{
+    color:darkblue;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    padding:5px;
+}
+
+button{
+    background:blue;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkblue;
+}
